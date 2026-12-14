@@ -564,7 +564,7 @@ a { color: inherit; text-decoration: none; }
 
 .food-card:hover .food-img-wrap img { transform: scale(1.04); }
 
-.food-info { padding: 20px; }
+.food-info { padding: 20px; text-align: center; }
 
 .food-info h3 {
   font-family: "Cormorant Garamond", Georgia, serif;
@@ -597,6 +597,7 @@ a { color: inherit; text-decoration: none; }
   padding-bottom: 10px;
   border-bottom: 2px solid var(--slate-dark);
   color: var(--espresso);
+  text-align: center;
 }
 
 .menu-list {
@@ -1607,7 +1608,7 @@ a { color: inherit; text-decoration: none; }
   }
 
   .section { padding: 42px 0; }
-  .section-head { margin-bottom: 26px; }
+  .section-head { margin-bottom: 26px; text-align: center; margin-inline: auto; }
   .section-title, .story-title, .amenities-copy h2 { font-size: 1.85rem; }
   .section-lead, .story-copy p, .story-quote, .amenities-copy p { font-size: 0.94rem; }
   .btn { padding: 11px 20px; font-size: 0.88rem; }
@@ -1618,18 +1619,25 @@ a { color: inherit; text-decoration: none; }
   .pillar-item h3 { font-size: 1.45rem; }
   .pillar-item p { font-size: 0.9rem; }
   .story-grid { margin-top: 32px; gap: 22px; }
+  .story-copy { text-align: center; }
   .story-media img { max-height: 205px; }
 
   .food-showcase, .menu-photo-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 28px; }
-  .food-info { padding: 12px; }
+  .food-info { padding: 12px; text-align: center; }
   .food-info h3 { font-size: 1.2rem; margin-bottom: 4px; }
   .food-info p { font-size: 0.84rem; line-height: 1.4; }
 
   .menu-board, .reviews-all-grid, .catalog-grid, .contact-grid { grid-template-columns: 1fr; }
-  .menu-board { padding: 18px; gap: 22px; }
-  .menu-col h4 { font-size: 1.38rem; }
-  .menu-list span { font-size: 0.92rem; }
-  .menu-list em { font-size: 0.82rem; }
+  .menu-board { padding: 18px 16px; gap: 22px; }
+  .menu-col h4 { font-size: 1.38rem; text-align: center; }
+  .menu-list li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    padding: 9px 0;
+  }
+  .menu-list span { font-size: 0.96rem; }
+  .menu-list em { font-size: 0.82rem; text-align: left; }
 
   .home-gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
   .home-gallery-item { border-radius: 8px; }
@@ -1645,16 +1653,22 @@ a { color: inherit; text-decoration: none; }
   .dining-item p { font-size: 0.88rem; }
 
   .rooms-header { text-align: center; }
-  .amenities-band { padding: 44px 0; }
-  .amenities-cards { grid-template-columns: 1fr 1fr; gap: 10px; }
-  .amenity-inner { padding: 18px 8px; }
-  .amenity-inner span { font-size: 1.05rem; }
+  .amenities-band { padding: 40px 0; }
+  .amenities-layout { gap: 24px; }
+  .amenities-copy { text-align: center; }
+  .amenities-copy p { margin-inline: auto; }
+  .amenities-cards { grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .amenity-box { padding: 4px; }
+  .amenity-inner { padding: 12px 4px; gap: 7px; }
+  .amenity-inner svg { width: 24px; height: 24px; }
+  .amenity-inner span { font-size: 0.72rem; line-height: 1.15; }
 
   .room-card { flex: 0 0 100%; }
   .room-img-wrap, .room-slider, .catalog-box-img { max-height: 195px; }
   .room-body, .catalog-box-body { padding: 16px; }
-  .room-body h3, .catalog-box-body h3 { font-size: 1.4rem; }
-  .room-amenities { font-size: 0.88rem; gap: 7px; }
+  .room-body h3, .catalog-box-body h3 { font-size: 1.4rem; text-align: center; }
+  .catalog-box-body .btn { align-self: center; }
+  .room-amenities { font-size: 0.88rem; gap: 7px; text-align: left; }
 
   .bikes-stage { height: 205px; }
   .bike-slide { width: 170px; height: 132px; }
